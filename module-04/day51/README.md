@@ -19,7 +19,3 @@ module-04/
         └── endpoints.md
 ```
 
-## Completion notes
-
-- Exercises 2 and 3 require observations from your own browser's Network tab. Replace the instruction placeholders with the actual requests and headers you inspect.
-- The endpoint table is a design proposal based on the Day 51 reading sheet. Confirm business rules against the full capstone requirements before implementation.

@@ -1,23 +1,9 @@
-# Exercise 2 — Inspect Three Network Requests
+## Exercise 2: Inspect three browser requests
 
-## Instructions
+Website inspected: https://ethiodelivery.com
 
-1. Open a website in Google Chrome.
-2. Press `F12` and open the **Network** tab.
-3. Select **Fetch/XHR**.
-4. Refresh the page or perform actions that trigger requests.
-5. Select three requests and record the actual details below.
-
-> Important: Do not submit example values as if you captured them. Fill this table using your own browser observations.
-
-| # | Method | Full path | Status code | Request body? |
+| Request | Method | Full path | Status code | Request body? |
 |---|---|---|---|---|
-| 1 | _Record from DevTools_ | _Record from DevTools_ | _Record from DevTools_ | _Yes/No_ |
-| 2 | _Record from DevTools_ | _Record from DevTools_ | _Record from DevTools_ | _Yes/No_ |
-| 3 | _Record from DevTools_ | _Record from DevTools_ | _Record from DevTools_ | _Yes/No_ |
-
-## Evidence / notes
-
-- Website tested:
-- Date:
-- Any observation:
+| 1. Homepage | GET | https://ethiodelivery.com/ | 200 | No |
+| 2. Google Tag Manager | GET | https://www.googletagmanager.com/gtag/js?id=G-ZMBBD67SQ2 | 200 | No |
+| 3. YouTube playback stats | POST | https://www.youtube-nocookie.com/api/stats/playback?ns=yt&el=embedded&cpn=zpzWV7uvxx4C3Iz-... | 204 | Yes |
