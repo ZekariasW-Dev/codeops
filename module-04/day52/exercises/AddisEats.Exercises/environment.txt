@@ -1,0 +1,5 @@
+DAY 52 — .NET ENVIRONMENT
+
+Run `dotnet --info` in PowerShell on your own computer and replace this file with its complete output.
+
+If the command fails, record the exact command, complete error message, and steps you tried.
