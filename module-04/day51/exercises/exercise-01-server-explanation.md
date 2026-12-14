@@ -1,0 +1,3 @@
+# Exercise 1 — What Is a Server?
+
+A server is a program that continuously waits for requests from other applications or devices. When someone opens an application and requests information, the server receives that request, processes it, and sends back an appropriate response. For example, when someone opens a food delivery application and searches for restaurants in Bole, the server finds the matching restaurants and returns their information. Unlike ordinary programs that finish running, a server keeps running and listening for new requests. It allows different applications to communicate and exchange information.
